@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🏨 Sistem Rekomendasi Hotel Bali — Content-Based Filtering
 ![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)  
 ![Python](https://img.shields.io/badge/Python-3.9%2B-green.svg)  
@@ -70,3 +71,6 @@ Menampilkan daftar hotel dengan skor kemiripan tertinggi
 Mengelompokkan hasil rekomendasi untuk analisis tambahan
 
 ---
+=======
+# Sistem-Rekomendasi-Pariwisata
+>>>>>>> a9edfdab58da538ec0b1f3cd68ddb0f26ea1c426
